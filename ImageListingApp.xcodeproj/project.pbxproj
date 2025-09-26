@@ -6,6 +6,15 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A84AC9E22E869CCD007C292A /* IQKeyboardManagerSwift in Frameworks */ = {isa = PBXBuildFile; productRef = A84AC9E12E869CCD007C292A /* IQKeyboardManagerSwift */; };
+		A84ACA452E86A117007C292A /* ImageListingAppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A84ACA432E86A117007C292A /* ImageListingAppTests.swift */; };
+		A84ACA492E86A117007C292A /* ImageListingAppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A84ACA462E86A117007C292A /* ImageListingAppUITests.swift */; };
+		A84ACA4A2E86A117007C292A /* ImageListingAppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A84ACA472E86A117007C292A /* ImageListingAppUITestsLaunchTests.swift */; };
+		A84ACABA2E86A910007C292A /* RealmSwift in Frameworks */ = {isa = PBXBuildFile; productRef = A84ACAB92E86A910007C292A /* RealmSwift */; };
+		A84ACB3F2E86BF52007C292A /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = A84ACB3E2E86BF52007C292A /* Kingfisher */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A84AC9AE2E8693CA007C292A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,10 +36,13 @@
 		A84AC9972E8693C9007C292A /* ImageListingApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ImageListingApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A84AC9AD2E8693CA007C292A /* ImageListingAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ImageListingAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A84AC9B72E8693CA007C292A /* ImageListingAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ImageListingAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A84ACA432E86A117007C292A /* ImageListingAppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageListingAppTests.swift; sourceTree = "<group>"; };
+		A84ACA462E86A117007C292A /* ImageListingAppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageListingAppUITests.swift; sourceTree = "<group>"; };
+		A84ACA472E86A117007C292A /* ImageListingAppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImageListingAppUITestsLaunchTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		A84AC9BF2E8693CA007C292A /* Exceptions for "ImageListingApp" folder in "ImageListingApp" target */ = {
+		A84ACC0C2E8708D0007C292A /* Exceptions for "ImageListingApp" folder in "ImageListingApp" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -40,22 +52,12 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A84AC9992E8693C9007C292A /* ImageListingApp */ = {
+		A84ACBD92E8708D0007C292A /* ImageListingApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				A84AC9BF2E8693CA007C292A /* Exceptions for "ImageListingApp" folder in "ImageListingApp" target */,
+				A84ACC0C2E8708D0007C292A /* Exceptions for "ImageListingApp" folder in "ImageListingApp" target */,
 			);
 			path = ImageListingApp;
-			sourceTree = "<group>";
-		};
-		A84AC9B02E8693CA007C292A /* ImageListingAppTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ImageListingAppTests;
-			sourceTree = "<group>";
-		};
-		A84AC9BA2E8693CA007C292A /* ImageListingAppUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ImageListingAppUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -65,6 +67,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A84ACB3F2E86BF52007C292A /* Kingfisher in Frameworks */,
+				A84ACABA2E86A910007C292A /* RealmSwift in Frameworks */,
+				A84AC9E22E869CCD007C292A /* IQKeyboardManagerSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -88,9 +93,9 @@
 		A84AC98E2E8693C9007C292A = {
 			isa = PBXGroup;
 			children = (
-				A84AC9992E8693C9007C292A /* ImageListingApp */,
-				A84AC9B02E8693CA007C292A /* ImageListingAppTests */,
-				A84AC9BA2E8693CA007C292A /* ImageListingAppUITests */,
+				A84ACBD92E8708D0007C292A /* ImageListingApp */,
+				A84ACA442E86A117007C292A /* ImageListingAppTests */,
+				A84ACA482E86A117007C292A /* ImageListingAppUITests */,
 				A84AC9982E8693C9007C292A /* Products */,
 			);
 			sourceTree = "<group>";
@@ -103,6 +108,23 @@
 				A84AC9B72E8693CA007C292A /* ImageListingAppUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A84ACA442E86A117007C292A /* ImageListingAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				A84ACA432E86A117007C292A /* ImageListingAppTests.swift */,
+			);
+			path = ImageListingAppTests;
+			sourceTree = "<group>";
+		};
+		A84ACA482E86A117007C292A /* ImageListingAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				A84ACA462E86A117007C292A /* ImageListingAppUITests.swift */,
+				A84ACA472E86A117007C292A /* ImageListingAppUITestsLaunchTests.swift */,
+			);
+			path = ImageListingAppUITests;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -121,10 +143,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				A84AC9992E8693C9007C292A /* ImageListingApp */,
+				A84ACBD92E8708D0007C292A /* ImageListingApp */,
 			);
 			name = ImageListingApp;
 			packageProductDependencies = (
+				A84AC9E12E869CCD007C292A /* IQKeyboardManagerSwift */,
+				A84ACAB92E86A910007C292A /* RealmSwift */,
+				A84ACB3E2E86BF52007C292A /* Kingfisher */,
 			);
 			productName = ImageListingApp;
 			productReference = A84AC9972E8693C9007C292A /* ImageListingApp.app */;
@@ -142,9 +167,6 @@
 			);
 			dependencies = (
 				A84AC9AF2E8693CA007C292A /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				A84AC9B02E8693CA007C292A /* ImageListingAppTests */,
 			);
 			name = ImageListingAppTests;
 			packageProductDependencies = (
@@ -165,9 +187,6 @@
 			);
 			dependencies = (
 				A84AC9B92E8693CA007C292A /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				A84AC9BA2E8693CA007C292A /* ImageListingAppUITests */,
 			);
 			name = ImageListingAppUITests;
 			packageProductDependencies = (
@@ -208,6 +227,11 @@
 			);
 			mainGroup = A84AC98E2E8693C9007C292A;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A84AC9E02E869CCD007C292A /* XCRemoteSwiftPackageReference "IQKeyboardManager" */,
+				A84ACAB62E86A910007C292A /* XCRemoteSwiftPackageReference "realm-swift" */,
+				A84ACB3D2E86BF52007C292A /* XCRemoteSwiftPackageReference "Kingfisher" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A84AC9982E8693C9007C292A /* Products */;
 			projectDirPath = "";
@@ -256,6 +280,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A84ACA452E86A117007C292A /* ImageListingAppTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -263,6 +288,8 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A84ACA492E86A117007C292A /* ImageListingAppUITests.swift in Sources */,
+				A84ACA4A2E86A117007C292A /* ImageListingAppUITestsLaunchTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -563,6 +590,51 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A84AC9E02E869CCD007C292A /* XCRemoteSwiftPackageReference "IQKeyboardManager" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/hackiftekhar/IQKeyboardManager.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.1;
+			};
+		};
+		A84ACAB62E86A910007C292A /* XCRemoteSwiftPackageReference "realm-swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/realm/realm-swift.git";
+			requirement = {
+				branch = master;
+				kind = branch;
+			};
+		};
+		A84ACB3D2E86BF52007C292A /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.5.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A84AC9E12E869CCD007C292A /* IQKeyboardManagerSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A84AC9E02E869CCD007C292A /* XCRemoteSwiftPackageReference "IQKeyboardManager" */;
+			productName = IQKeyboardManagerSwift;
+		};
+		A84ACAB92E86A910007C292A /* RealmSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A84ACAB62E86A910007C292A /* XCRemoteSwiftPackageReference "realm-swift" */;
+			productName = RealmSwift;
+		};
+		A84ACB3E2E86BF52007C292A /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A84ACB3D2E86BF52007C292A /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A84AC98F2E8693C9007C292A /* Project object */;
 }
